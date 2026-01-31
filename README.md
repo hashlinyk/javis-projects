@@ -12,8 +12,7 @@ javis_projects/
 ├── references/            # 参考文档
 │   └── AgentSkills介绍.md
 ├── active/                # 当前活跃项目（作为 git submodule）
-├── archive/               # 已归档项目（作为 git submodule）
-└── templates/             # 项目模板（可选，作为 git submodule）
+└── archive/               # 已归档项目（作为 git submodule）
 ```
 
 ## 版本管理策略
