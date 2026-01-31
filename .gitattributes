@@ -1,0 +1,7 @@
+# 自动检测换行符
+* text=auto
+
+# 特定文件使用特定换行符
+*.sh text eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
