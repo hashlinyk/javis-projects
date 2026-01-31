@@ -21,3 +21,7 @@ Thumbs.db
 # Environment
 .env
 .env.local
+
+# Submodule 工作目录（git 自动管理 .git 文件，不需要额外配置）
+# 项目模板
+templates/
